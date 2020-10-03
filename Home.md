@@ -7,5 +7,5 @@
 ## Road map
 - Tri-state devices? That's a **lot** of 7400 devices, I know it's a noticeable gap. I need to do some exploring about:
 
-    * Option 1: releasing devices that would allow simulation in a basic way (outputs with 1'bz)
-    * The Real Plan: making tri-state work properly, which has to be on a bus in top level module only, and on real external FPGA pins
+    * Option 1: Releasing devices that would allow simulation in a basic way (outputs with 1'bz)
+    * The Real Plan: Making tri-state work properly, which has to be on a bus in top level module only, and on real external FPGA pins
